@@ -1,0 +1,14 @@
+.row{
+    margin: 10px;
+}
+
+.col{
+    padding: 10px;
+    border: 2px solid red;
+    background-color: bisque;
+}
+
+.impar{
+    background-color: aqua;
+    border-color: seagreen;
+}

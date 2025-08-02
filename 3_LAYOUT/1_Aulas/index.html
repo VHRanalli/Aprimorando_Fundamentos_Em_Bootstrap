@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>Seção de Layout</h1>
+    <button class="btn btn-primary">Clica em Min</button>
+    
+    <!-- Container -->
+     <div class="container">
+        <h2>Titulo da Seção</h2>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+     </div>
+
+     <!-- Container Fluid -->
+     <div class="container-fluid">
+        <h2>Titulo da Seção</h2>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+        <p>Conteudo do container</p>
+     </div>
+
+     <!-- Container Breakpoint -->
+     <div class="container-sm">
+        <h2>Titulo da Seção</h2>
+        <p>Conteudo do container</p>
+     </div>
+     
+     <div class="container-md">
+        <h2>Titulo da Seção</h2>
+        <p>Conteudo do container</p>
+     </div>
+
+     <div class="container-lg">
+        <h2>Titulo da Seção</h2>
+        <p>Conteudo do container</p>
+     </div>
+
+     <!-- Trabalhando com Grid -->
+      <div class="container">
+        <div class="row">
+            <div class="col">
+                <p>Produto A</p>
+            </div>
+            <div class="col">
+                <p>Produto B</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <p>Produto C</p>
+            </div>
+            <div class="col">
+                <p>Produto D</p>
+            </div>
+            <div class="col">
+                <p>Produto E</p>
+            </div>
+        </div>
+      </div>
+
+      <!-- Trabalhando o Tamanho das Colunas -->
+       <div class="container" id="largura-limitada">
+        <div class="row">
+            <div class="col-4"></div>
+            <div class="col-4"></div>
+            <div class="col-4"></div>
+           <!-- Essa coluna fica de fora do container e é considerada um erro:
+             <div class="col-4"></div> 
+            -->
+        </div>
+       </div>
+
+       <!-- Vendo a classe que limita as colunas -->
+        <div class="container">
+            <div class="row row-cols-2">
+                <div class="col"></div>
+                <div class="col"></div>
+            </div>
+            <div class="row row-cols-2">
+                <div class="col"></div>
+                <div class="col"></div>
+            </div>
+            <div class="row row-cols-2">
+                <div class="col"></div>
+                <div class="col"></div>
+                <!-- A partir da proxima coluna ela ficara de fora da row -->
+                <div class="col"></div>
+            </div>
+        </div>
+
+        <!-- Trabalhando com Alinhamentos Verticais-->
+        <div class="container vertical">
+            <div class="row align-items-end">
+                <div class="col-6"></div>
+                <div class="col-6"></div>
+            </div>
+        </div>
+
+        <div class="container vertical">
+            <div class="row align-items-center">
+                <div class="col-6"></div>
+                <div class="col-6"></div>
+            </div>
+        </div>
+
+        <!-- Trabalhando com Alinhamento Horizontal -->
+        <div class="container vertical">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-3"></div>
+                <div class="col-3"></div>
+            </div>
+        </div>
+
+        <div class="container vertical">
+            <div class="row justify-content-end">
+                <div class="col-3"></div>
+                <div class="col-3"></div>
+            </div>
+        </div>
+
+        <!-- Trabalhando com item Alinhado Centralmente e por ele proprio-->
+        <div class="container vertical">
+            <div class="row">
+                <div class="col-3"></div>
+                <div class="col-3 align-self-center"></div>
+                <div class="col-3"></div>
+                <div class="col-3 align-self-center"></div>
+            </div>
+        </div>
+
+        <div class="container vertical">
+            <div class="row">
+                <div class="col-4"></div>
+                <div class="col-4 align-self-center"></div>
+                <div class="col-4 align-self-end"></div>
+            </div>
+        </div>
+
+        <!-- Ordem dos Fatores -->
+         <div class="container vertical">
+            <div class="row">
+                <div class=" col-sm-12 col-3 order-3">3</div>
+                <div class="col-sm-12 col-3 order-1">1</div>
+                <div class="col-sm-12 col-3 order-4">4</div>
+                <div class="col-sm-12 col-3 order-2">2</div>
+            </div>
+        </div>
+
+        <!-- Trabalhando com o Offset -->
+        <div class="container vertical" id="offset">
+            <h3>Vemos aqui que o offset cria espaçamentos</h3>
+            <div class="row">
+                <div class="col-md-3">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-1">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-2">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-3">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-4">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-5">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-6">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-7">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-8">3</div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 offset-md-9">3</div>
+            </div>
+        </div>
+
+        <!-- Trabalahndo com os Gutters-->
+         <div class="container" id="gutter">
+            <div class="row gx-2">
+                <div class="col">
+                    <p>GX</p>
+                </div>
+                <div class="col">
+                    <p>GX</p>
+                </div>
+            </div>
+            <div class="row gy-4">
+                <div class="col">
+                    <p>GY</p>
+                </div>
+                <div class="col">
+                    <p>GY</p>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-6">
+                    <p>G</p>
+                </div>
+                <div class="col-6">
+                    <p>G</p>
+                </div>
+                <div class="col-6">
+                    <p>G</p>
+                </div>
+                <div class="col-6">
+                    <p>G</p>
+                </div>
+            </div>
+         </div>
+</body>
+</html>
